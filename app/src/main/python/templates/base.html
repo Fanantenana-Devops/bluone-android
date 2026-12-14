@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="dark">
+<head>
+    <link rel="manifest" href="/static/manifest.json">
+    <meta name="theme-color" content="#0b0f14">
+    <link rel="icon" href="/static/icons/icon-192.png">
+    <style>
+        body { background: #0b0f14; color: #e8eef5; }
+        .card { background: #131a22; border: 1px solid #ffffff10; }
+        .stat-value { font-size: 2rem; font-weight: 700; }
+        .muted { color: #8fa1b3; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-black mb-4">
+        <div class="container">
+            <span class="navbar-brand">Blue One</span>
+        </div>
+    </nav>
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/static/sw.js');
+        }
+    </script>
+</body>
+</html>

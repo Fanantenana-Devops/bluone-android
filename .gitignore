@@ -1,0 +1,17 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+bluone.db
+*.db-journal
+.vscode/
+.idea/
+.DS_Store

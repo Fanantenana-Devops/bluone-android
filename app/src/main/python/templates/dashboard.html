@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="card p-3">
+            <div class="muted">Aujourd'hui</div>
+            <div class="stat-value" id="today-total">--</div>
+            <div class="muted small">
+                Mobile <span id="today-mobile">--</span>
+                &nbsp;·&nbsp;
+                Wi-Fi <span id="today-wifi">--</span>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card p-3">
+            <div class="muted">Débit instantané</div>
+            <div class="stat-value">
+                ↓ <span id="rate-down">--</span>
+            </div>
+            <div class="muted small">
+                ↑ <span id="rate-up">--</span>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card p-3">
+            <div class="muted">Projection mensuelle</div>
+            <div class="stat-value" id="projected">--</div>
+            <div class="muted small">Budget conseillé : <span id="budget">--</span></div>
+        </div>
+    </div>
+</div>
+
+<div class="card p-3 mb-4">
+    <h5>Consommation 30 derniers jours</h5>
+    <div style="height: 300px;">
+        <canvas id="chart"></canvas>
+    </div>
+</div>
+
+<div class="card p-3">
+    <h5>Analyse prédictive</h5>
+    <p id="narrative" class="mb-0">Chargement...</p>
+</div>
+
+{% endblock %}
